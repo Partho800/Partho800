@@ -22,17 +22,6 @@ With 2+ years of web engineering experience, I build fast, secure, and custom Wo
 - 📍 Based in Dhaka, Bangladesh.
 - 🌐 Visit my website: [pnscodebd.vercel.app](https://pnscodebd.vercel.app/).
 
-## Featured projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| [Elementor-Widget](https://github.com/Partho800/Elementor-Widget) | Custom Elementor widgets | PHP |
-| [Wordpress-WhatsApp-Button](https://github.com/Partho800/Wordpress-WhatsApp-Button) | WhatsApp button plugin | PHP |
-| [Jadubazar-Mobile-App](https://github.com/Partho800/Jadubazar-Mobile-App) | Mobile application | TypeScript |
-| [Pnscode-Social-Login-and-Register](https://github.com/Partho800/Pnscode-Social-Login-and-Register) | WordPress social login plugin | PHP |
-| [Fraud-Check-for-WooCommerce](https://github.com/Partho800/Fraud-Check-for-WooCommerce) | WooCommerce fraud checking | PHP |
-| [Ai-Chat-bot](https://github.com/Partho800/Ai-Chat-bot) | AI chatbot project | PHP |
-
 ## Tech I work with
 
 <p>
