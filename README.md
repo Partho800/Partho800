@@ -4,9 +4,9 @@
 
 # Hi, I'm Partho Samadder 👋
 
-### Full-Stack WordPress Developer · Dhaka, Bangladesh
+### Full-Stack Developer · Dhaka, Bangladesh
 
-With 2+ years of web engineering experience, I build fast, secure, and custom WordPress websites, plugins, and web applications.
+I'm a Full-Stack Developer with 2+ years of web engineering experience, building fast, secure websites and web applications.
 
 [![Website](https://img.shields.io/badge/Website-PNS_Code-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pnscodebd.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Partho800-181717?style=for-the-badge&logo=github)](https://github.com/Partho800)
@@ -17,10 +17,11 @@ With 2+ years of web engineering experience, I build fast, secure, and custom Wo
 
 ## About me
 
-- 🧩 I work on custom WordPress themes, plugins, and WooCommerce features.
-- 🛠️ I also build web apps with TypeScript and JavaScript.
+- 👨‍💻 Full-Stack Developer working across frontend, backend, and mobile app development.
+- 🌐 I build custom WordPress themes, plugins, and WooCommerce features.
+- ⚛️ I work with React, Next.js, React Native, TypeScript, JavaScript, and PHP.
 - 📍 Based in Dhaka, Bangladesh.
-- 🌐 Visit my website: [pnscodebd.vercel.app](https://pnscodebd.vercel.app/).
+- 🔗 Visit my website: [pnscodebd.vercel.app](https://pnscodebd.vercel.app/).
 
 ## Tech I work with
 
@@ -30,6 +31,9 @@ With 2+ years of web engineering experience, I build fast, secure, and custom Wo
   <img alt="WooCommerce" src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 </p>
 
 ## GitHub at a glance
