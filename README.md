@@ -36,16 +36,11 @@ I'm a Full-Stack Developer with 2+ years of web engineering experience, building
   <img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 </p>
 
-## GitHub at a glance
+## What I build
 
-<div align="center">
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Partho800&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)](https://github.com/Partho800)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Partho800&layout=compact&hide_border=true&theme=github_dark)](https://github.com/Partho800)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Partho800&theme=github-dark-blue&hide_border=true)](https://github.com/Partho800)
-
-</div>
+- 🛒 **WordPress & WooCommerce:** custom themes, plugins, and e-commerce features.
+- 🌐 **Web applications:** responsive full-stack experiences with React and Next.js.
+- 📱 **Mobile applications:** cross-platform apps with React Native.
 
 ---
 
